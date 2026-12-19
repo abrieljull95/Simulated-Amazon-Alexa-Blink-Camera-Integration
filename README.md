@@ -5,18 +5,18 @@ This project discusses the problem statement highlighting the issue of the Amazo
 
 
 ### Career Skills 
--Became more familiar with Microsoft tools like Asure and Projects.
+- Became more familiar with Microsoft tools like Azure and Projects.
 
--I used outside tools like draw.io to elevate my flow chart. 
+- I used outside tools like draw.io to elevate my flowchart. 
 
--Practiced taking an idea and turning it into a real project pitch.
+- Practiced taking an idea and turning it into a real project pitch.
 
--Worked on my thought organization and using real data to back a solution.
+- Worked on my thought organization and using real data to back a solution.
 
--Improved my presentation skills.
+- Improved my presentation skills.
 
 
-https://abrieljull95.wixsite.com/my-site
+[View Portfolio on Wix](https://abrieljull95.wixsite.com/my-site)
  
  
 
