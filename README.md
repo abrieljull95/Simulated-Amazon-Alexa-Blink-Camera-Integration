@@ -16,8 +16,6 @@ This project discusses the problem statement highlighting the issue of the Amazo
 -Improved my presentation skills.
 
 
-https://mydevryedu-my.sharepoint.com/:p:/g/personal/ajull_my_devry_edu/cQqHed7-5mv8TIiJzatc0hhzEgUD-swSQrKwE6R19ba7lSP-Tw
-
 https://abrieljull95.wixsite.com/my-site
  
  
